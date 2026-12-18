@@ -1,6 +1,7 @@
 name: Epic
 description: Large initiative that groups Features (DevOps Epic)
 title: "[Epic] "
+type: Epic
 labels: ["triage"]
 body:
   - type: markdown

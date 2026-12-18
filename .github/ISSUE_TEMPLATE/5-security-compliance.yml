@@ -1,6 +1,7 @@
 name: Security / Compliance
 description: Audit finding, control gap, risk item or compliance evidence task
 title: "[Security] "
+type: Security/Compliance
 labels: ["security", "triage"]
 body:
   - type: markdown
