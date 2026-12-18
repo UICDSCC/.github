@@ -1,0 +1,6 @@
+{
+  "name": "DSCC PowerShell lint",
+  "description": "PSScriptAnalyzer with results in code scanning.",
+  "iconName": "octicon terminal",
+  "categories": ["PowerShell"]
+}

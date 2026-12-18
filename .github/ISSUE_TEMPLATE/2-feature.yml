@@ -1,0 +1,64 @@
+name: Feature / User Story
+description: New capability or change (DevOps User Story / Feature)
+title: ""
+type: Feature
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include PHI, patient or participant identifiers, credentials or screenshots containing them."
+  - type: textarea
+    id: business_case
+    attributes:
+      label: Business Case
+      description: Why is this needed and what value does it deliver?
+    validations: { required: true }
+  - type: textarea
+    id: story
+    attributes:
+      label: Description
+      placeholder: "As a <role>, I want <capability> so that <benefit>."
+    validations: { required: true }
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: "- [ ] Given ... when ... then ..."
+    validations: { required: true }
+  - type: input
+    id: business_owner
+    attributes:
+      label: Business Owner
+  - type: input
+    id: ticket
+    attributes:
+      label: ServiceDesk Ticket #
+  - type: dropdown
+    id: value_area
+    attributes:
+      label: Value Area
+      options: [Business, Architectural]
+      default: 0
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options: [Low, Medium, High]
+  - type: checkboxes
+    id: program
+    attributes:
+      label: Program
+      options:
+        - label: All
+        - label: Connect Care
+        - label: Core
+        - label: Home Care
+        - label: Interim Relief
+        - label: n/a
+  - type: checkboxes
+    id: attest
+    attributes:
+      label: Data handling
+      options:
+        - label: This issue contains no PHI, participant identifiers or secrets.
+          required: true

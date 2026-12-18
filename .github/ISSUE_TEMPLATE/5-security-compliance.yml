@@ -1,0 +1,46 @@
+name: Security / Compliance
+description: Audit finding, control gap, risk item or compliance evidence task
+title: "[Security] "
+labels: ["security", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "For an active vulnerability or incident, follow SECURITY.md instead of opening an issue. Describe controls generically; no hostnames, IPs or exploit detail."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Audit finding, Control gap, Risk acceptance, Policy / procedure, Evidence collection, Vendor / third-party]
+    validations: { required: true }
+  - type: input
+    id: framework
+    attributes:
+      label: Framework / control reference
+      placeholder: "HIPAA 164.312(b), NIST 800-53 AU-6, NCQA CM 1 ..."
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations: { required: true }
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      options: [Low, Medium, High]
+    validations: { required: true }
+  - type: textarea
+    id: remediation
+    attributes:
+      label: Remediation / acceptance criteria
+    validations: { required: true }
+  - type: input
+    id: business_owner
+    attributes:
+      label: Risk / Business Owner
+  - type: checkboxes
+    id: attest
+    attributes:
+      label: Data handling
+      options:
+        - label: This issue contains no PHI, participant identifiers, secrets or exploitable detail.
+          required: true

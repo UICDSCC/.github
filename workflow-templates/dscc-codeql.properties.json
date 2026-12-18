@@ -1,0 +1,6 @@
+{
+  "name": "DSCC CodeQL",
+  "description": "DSCC standard CodeQL analysis on push, PR and weekly schedule.",
+  "iconName": "octicon shield-check",
+  "categories": ["Code Scanning", "Python", "TypeScript", "JavaScript"]
+}

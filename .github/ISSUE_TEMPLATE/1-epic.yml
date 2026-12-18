@@ -1,0 +1,47 @@
+name: Epic
+description: Large initiative that groups Features (DevOps Epic)
+title: "[Epic] "
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include PHI, patient or participant identifiers, credentials or screenshots containing them."
+  - type: textarea
+    id: business_case
+    attributes:
+      label: Business Case
+      description: Why this matters to DSCC, who benefits and what happens if we do not do it.
+    validations: { required: true }
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: Objectives and success measures
+      placeholder: "- Objective...\n- Measured by..."
+    validations: { required: true }
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (in / out)
+  - type: input
+    id: business_owner
+    attributes:
+      label: Business Owner
+    validations: { required: true }
+  - type: checkboxes
+    id: program
+    attributes:
+      label: Program
+      options:
+        - label: All
+        - label: Connect Care
+        - label: Core
+        - label: Home Care
+        - label: Interim Relief
+        - label: n/a
+  - type: checkboxes
+    id: attest
+    attributes:
+      label: Data handling
+      options:
+        - label: This issue contains no PHI, participant identifiers or secrets.
+          required: true

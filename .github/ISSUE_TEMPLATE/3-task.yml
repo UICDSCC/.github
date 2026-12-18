@@ -1,0 +1,27 @@
+name: Task
+description: Specific piece of work, usually a sub-issue of a Feature (DevOps Task)
+title: ""
+type: Task
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations: { required: true }
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      placeholder: "- [ ] ..."
+  - type: input
+    id: parent
+    attributes:
+      label: Parent Feature (if not added as a sub-issue)
+      placeholder: "#123"
+  - type: checkboxes
+    id: attest
+    attributes:
+      label: Data handling
+      options:
+        - label: This issue contains no PHI, participant identifiers or secrets.
+          required: true
