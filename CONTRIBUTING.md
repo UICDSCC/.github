@@ -12,4 +12,4 @@
 - Never commit exports, logs, .env files, certificates or credentials.
 
 ## Status workflow
-New -> Refinement -> Ready -> In Progress -> In QA -> Done (or Removed).
+Todo -> In progress -> Done, tracked on the organization project.

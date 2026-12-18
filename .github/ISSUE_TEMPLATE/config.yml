@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: IT support or access request
-    url: https://servicedesk.ad.uic.edu:8080/
-    about: Submit end-user support, access and hardware requests through the DSCC ServiceDesk, not GitHub.
   - name: Report a security vulnerability
     url: https://github.com/UICDSCC/.github/blob/main/SECURITY.md
     about: Do not open a public issue for vulnerabilities. Follow the security policy.

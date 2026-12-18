@@ -2,7 +2,7 @@
 
 This repository provides default community health files, issue forms, the pull request template and starter workflows for every repository in the UICDSCC organization that does not define its own.
 
-**This repository is public so GitHub can apply its defaults. Never add PHI, credentials, IP addresses or internal system details here.**
+**This repository is public so GitHub can apply its defaults. Never add PHI, credentials, hostnames, IP addresses or internal system details here.**
 
 | Path | Purpose |
 |---|---|
@@ -30,8 +30,8 @@ For new repositories, start from the private `dscc-repo-template` repository.
 | Value Area | Org issue field **Value Area** |
 | Story Points | Org issue field **Effort** (High/Medium/Low) |
 | Area Path / DevOps project | Org issue field **Area** |
-| Program | Org issue field **Program** (multi-select) plus `program:` labels |
+| Program | Org issue field **Program** (multi-select) |
 | Start Date / Finish Date | **Start date** / **Target date** |
-| State | Project **Status**: New, Refinement, Ready, In Progress, In QA, Done, Removed |
-| Iteration Path | Project **Iteration** field |
+| State | Project **Status**: Todo, In progress, Done |
+| Iteration Path | Project **Iteration** field (2 weeks) |
 | Tags | Labels |
